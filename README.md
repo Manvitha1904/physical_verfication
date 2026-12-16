@@ -56,7 +56,7 @@ Update this section only after completing the work on your own system.
 ### My environment
 
 - Name: Manvitha S S
-- Operating System: Ubuntu 24.04 LTS (WSL2 on Windows)
+- Operating System: Ubuntu 24.04 LTS 
 - SKY130A PDK version: SkyWater 130 nm (open_pdks 1.0.269)
 - Magic version: 8.3.541
 - Xschem version: 3.4.8
@@ -71,6 +71,3 @@ This workspace is based on and contains material from the reference repository:
 - The original README and included workshop material describe a VSD physical-verification workshop. Please consult the original repository for its full context, contributor credits and applicable license information.
 - This repository is an adapted personal study workspace. Keep the original attribution and applicable license notices when reusing or modifying the reference files.
 
-## Before publishing
-
-Replace the placeholders with your own environment details. Add only screenshots, logs and results that you generated. Explain any changes you make to the supplied designs and scripts. Do not claim that reference outputs are your own verification results.
