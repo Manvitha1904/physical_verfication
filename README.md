@@ -40,7 +40,6 @@ Tool versions and installation paths depend on the local environment. Configure 
 
 ## Personal progress log
 
-Update this section only after completing the work on your own system.
 
 - [ ] Configure SKY130A PDK and EDA tools
 - [ ] Recreate or independently inspect the inverter schematic
