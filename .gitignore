@@ -1,0 +1,12 @@
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Temporary simulation and extraction files (review before ignoring project outputs)
+*.tmp
+*.bak
+*.log~
