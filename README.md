@@ -55,13 +55,13 @@ Update this section only after completing the work on your own system.
 
 ### My environment
 
-- Name: _Add your name_
-- Operating system: _Add OS and version_
-- SKY130A PDK version/commit: _Add version_
-- Magic version: _Add version_
-- Xschem version: _Add version_
-- Netgen version: _Add version_
-- ngspice version: _Add version_
+- Name: Manvitha S S
+- Operating System: Ubuntu 24.04 LTS (WSL2 on Windows)
+- SKY130A PDK version: SkyWater 130 nm (open_pdks 1.0.269)
+- Magic version: 8.3.541
+- Xschem version: 3.4.8
+- Netgen version: 1.5.295
+- ngspice version: 45.2
 
 ## Reference and attribution
 
