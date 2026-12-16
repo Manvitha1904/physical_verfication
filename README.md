@@ -28,7 +28,7 @@ This repository is a personal learning and implementation workspace for understa
 
 Tool versions and installation paths depend on the local environment. Configure the PDK and tool paths for your own machine before running scripts.
 
-## Suggested workflow
+## workflow
 
 1. Install and configure the SKY130A PDK and required EDA tools.
 2. Open and understand the inverter schematic in Xschem.
